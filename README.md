@@ -1,6 +1,6 @@
-# Awesome Startup Directories: 1,016 AI Tools, SaaS & Product Launch Websites (2027)
+# Awesome Startup Directories: 1,019 AI Tools, SaaS & Product Launch Websites (2027)
 
-A comprehensive directory of **1,016 websites** to discover opportunities for AI tool promotion, SaaS product marketing, startup launches, software discovery, founder networking, and referral traffic.
+A comprehensive directory of **1,019 websites** to discover opportunities for AI tool promotion, SaaS product marketing, startup launches, software discovery, founder networking, and referral traffic.
 
 ## Featured platform
 
@@ -12,10 +12,10 @@ Explore the [AlchemistAI.cc directory](https://alchemistai.cc/directory/).
 
 ## Contents
 
-- [AI tool directories (183)](#ai-tool-directories)
+- [AI tool directories (185)](#ai-tool-directories)
 - [Product launch platforms (69)](#product-launch-platforms)
 - [Startup and SaaS directories (528)](#startup-and-saas-directories)
-- [Software review and comparison sites (55)](#software-review-and-comparison-sites)
+- [Software review and comparison sites (56)](#software-review-and-comparison-sites)
 - [Founder and developer communities (41)](#founder-and-developer-communities)
 - [Press and media outlets (57)](#press-and-media-outlets)
 - [Newsletter directories (28)](#newsletter-directories)
@@ -895,6 +895,7 @@ Explore software listing and review opportunities.
 | 834 | [saassoftware.org](https://saassoftware.org) | 19 | — | — |
 | 835 | [techdirectory.io](https://techdirectory.io) | 18 | dofollow | Free |
 | 836 | [goodfirms.co](https://goodfirms.co) | — | — | Free |
+| 1019 | [altworthy.com](https://altworthy.com) | — | — | Free + paid |
 
 ## Founder and developer communities
 
@@ -1136,7 +1137,7 @@ Additional source entries. Not all are directories or accept submissions.
 
 ## Download the dataset
 
-The [directories.csv](directories.csv) file includes all 1,016 website URLs with names, suggested categories, reported Domain Rating, backlink type and pricing. Use it to filter by category or research potential listings.
+The [directories.csv](directories.csv) file includes all 1,019 website URLs with names, suggested categories, reported Domain Rating, backlink type and pricing. Use it to filter by category or research potential listings.
 
 ## Submission checklist
 
