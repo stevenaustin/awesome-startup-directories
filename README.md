@@ -1,6 +1,6 @@
-# Awesome Startup Directories: 2,108 AI Tools, SaaS & Product Launch Websites (2027)
+# Awesome Startup Directories: 2,109 AI Tools, SaaS & Product Launch Websites (2027)
 
-A comprehensive directory of **2,108 websites** to discover opportunities for AI tool promotion, SaaS product marketing, startup launches, software discovery, founder networking, and referral traffic.
+A comprehensive directory of **2,109 websites** to discover opportunities for AI tool promotion, SaaS product marketing, startup launches, software discovery, founder networking, and referral traffic.
 
 ## Featured platform
 
@@ -14,7 +14,7 @@ Explore the [AlchemistAI.cc directory](https://alchemistai.cc/directory/).
 
 - [AI tool directories (185)](#ai-tool-directories)
 - [Product launch platforms (69)](#product-launch-platforms)
-- [Startup and SaaS directories (528)](#startup-and-saas-directories)
+- [Startup and SaaS directories (529)](#startup-and-saas-directories)
 - [Software review and comparison sites (56)](#software-review-and-comparison-sites)
 - [Founder and developer communities (41)](#founder-and-developer-communities)
 - [Press and media outlets (57)](#press-and-media-outlets)
@@ -836,6 +836,7 @@ General product discovery directories and startup resources.
 | 779 | [wip.chat](https://wip.chat/?ref=alchemistai.cc) | — | — | Free |
 | 780 | [woocommerce.com](https://woocommerce.com/?ref=alchemistai.cc) | — | — | Free |
 | 781 | [wordpress.org](https://wordpress.org/?ref=alchemistai.cc) | — | — | Free |
+| 2109 | [rocketsloth.ai](https://rocketsloth.ai/launch/submit?ref=alchemistai.cc) | — | — | Free |
 
 ## Software review and comparison sites
 
@@ -2234,7 +2235,7 @@ Newly supplied websites and submission resources. URLs have not been independent
 
 ## Download the dataset
 
-The [directories.csv](directories.csv) file includes all 2,108 unique website hostnames with names, suggested categories, reported Domain Rating, backlink type and pricing. New entries have blank metrics when none were supplied.
+The [directories.csv](directories.csv) file includes all 2,109 unique website hostnames with names, suggested categories, reported Domain Rating, backlink type and pricing. New entries have blank metrics when none were supplied.
 
 The [submission-links.csv](submission-links.csv) file contains 1,777 cleaned URLs derived from the 1,857 supplied links, including alternative submission pages and links for websites already in the main directory. Each link references its website position.
 
